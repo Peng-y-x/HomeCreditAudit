@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "started_utc": "20261124T163804903962Z",
+  "commit": "8276951ca95a5a0f0060bbbab2c6737c13fbc8e1",
+  "python": "3.14.7",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "lightgbm": "4.6.0"
+  },
+  "input_bytes": {
+    "application_train.csv": 166133370,
+    "application_test.csv": 26567651,
+    "bureau.csv": 170016717,
+    "bureau_balance.csv": 375592889,
+    "previous_application.csv": 404973293,
+    "POS_CASH_balance.csv": 392703158,
+    "installments_payments.csv": 723118349,
+    "credit_card_balance.csv": 424582605
+  },
+  "train_rows": 307511,
+  "test_rows": 48744,
+  "features": 1275,
+  "validation": "5 stratified folds, no shuffle; single-seed model per fold",
+  "fold_auc": [
+    0.7930237973786367,
+    0.7984945933061937,
+    0.7932712139370058,
+    0.7964746308333298,
+    0.7987846474572944
+  ],
+  "mean_fold_auc": 0.7960097765824921,
+  "pooled_oof_auc": 0.795988454417902,
+  "training_seeds": [
+    42,
+    10,
+    2018,
+    38,
+    28
+  ],
+  "final_boost_rounds": 8615,
+  "finished_utc": "2026-11-24T18:23:23.141253+00:00"
+}

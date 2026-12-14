@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.cache/
+data/
+reference/
+runs/
+results/
+models/
+tables/
+figures/
+author_comparison/
+runtime_packages/
+*.pkl
+*.npz
+*.csv.gz
+*.zip

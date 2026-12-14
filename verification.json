@@ -1,0 +1,30 @@
+{
+  "fits": 20,
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    71
+  ],
+  "library_versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "lightgbm": "4.6.0",
+    "fairlearn": "0.13.0"
+  },
+  "verified": [
+    "ID disjointness and stratification",
+    "group confusion counts",
+    "validation threshold tie rule",
+    "Fairlearn MetricFrame against confusion counts",
+    "training-only category codebooks",
+    "unseen category flags unused in all corrected trees",
+    "TreeSHAP log-odds additivity and case selection",
+    "raw applicant feature trace and saved model score",
+    "no gender-derived splits in ablation"
+  ]
+}

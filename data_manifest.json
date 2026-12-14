@@ -1,0 +1,78 @@
+{
+  "archive": "home-credit-default-risk.zip",
+  "archive_sha256": "4e7a243b13f6e3d40f682a9a0cfd59c70910ca6c5a4289f71ca1f25efbd8e3de",
+  "official_url": "https://www.kaggle.com/competitions/home-credit-default-risk/data",
+  "files": [
+    {
+      "name": "HomeCredit_columns_description.csv",
+      "rows": 219,
+      "columns": 5,
+      "bytes": 37383,
+      "crc32": "170bd4f5"
+    },
+    {
+      "name": "POS_CASH_balance.csv",
+      "rows": 10001358,
+      "columns": 8,
+      "bytes": 392703158,
+      "crc32": "f98d9c37"
+    },
+    {
+      "name": "application_test.csv",
+      "rows": 48744,
+      "columns": 121,
+      "bytes": 26567651,
+      "crc32": "f59dc305"
+    },
+    {
+      "name": "application_train.csv",
+      "rows": 307511,
+      "columns": 122,
+      "bytes": 166133370,
+      "crc32": "edd0b71a"
+    },
+    {
+      "name": "bureau.csv",
+      "rows": 1716428,
+      "columns": 17,
+      "bytes": 170016717,
+      "crc32": "8c620f57"
+    },
+    {
+      "name": "bureau_balance.csv",
+      "rows": 27299925,
+      "columns": 3,
+      "bytes": 375592889,
+      "crc32": "5b0f0f5c"
+    },
+    {
+      "name": "credit_card_balance.csv",
+      "rows": 3840312,
+      "columns": 23,
+      "bytes": 424582605,
+      "crc32": "c8cb85dc"
+    },
+    {
+      "name": "installments_payments.csv",
+      "rows": 13605401,
+      "columns": 8,
+      "bytes": 723118349,
+      "crc32": "81eddfa6"
+    },
+    {
+      "name": "previous_application.csv",
+      "rows": 1670214,
+      "columns": 37,
+      "bytes": 404973293,
+      "crc32": "f5b0da6b"
+    },
+    {
+      "name": "sample_submission.csv",
+      "rows": 48744,
+      "columns": 2,
+      "bytes": 536202,
+      "crc32": "bdeed738"
+    }
+  ],
+  "dictionary_matches_reference": true
+}

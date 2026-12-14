@@ -2,6 +2,22 @@
 
 **A fairness audit of James Dellinger's Home Credit LightGBM model**
 
+[Run the analysis in Colab](https://colab.research.google.com/github/Peng-y-x/HomeCreditAudit/blob/main/Home_Credit_Audit.ipynb) · [View the executed notebook](Home_Credit_Audit.ipynb) · [Rebuild from raw data](Reproduce.md) · [Presentation guide](Presentation.md)
+
+## Follow the experiment
+
+| Stage | Implementation | Evidence |
+|---|---|---|
+| 1. Reproduce the published model | [Feature engineering and LightGBM](phase1_baseline.ipynb) · [Runner](run_phase1.py) · [Rank comparison](compare_author_predictions.py) | [Baseline run](baseline_run.json) · [Agreement with the author](rank_comparison.json) |
+| 2. Profile the inputs | [Executed profiling notebook](phase2_profile.ipynb) | Eight source tables, 1,275 model inputs, missingness, group counts and score distributions |
+| 3. Fit four models on five splits | [Preprocessing](prepare.py) · [Training, thresholding, masking and TreeSHAP](train.py) | [20 fit settings](split_settings.csv) · [44 removed features](gender_features.csv) |
+| 4. Evaluate the held-out results | [Fairlearn, calibration and bootstrap](analyze.py) · [Independent checks](verify.py) | [Verification record](verification.json) · [Sensitivity curves](sensitivity_pp.csv) |
+| 5. Rebuild the presentation | [Executed audit notebook](Home_Credit_Audit.ipynb) · [Chart code](slide_charts.py) | Counts, recomputed rates and three slide graphics below |
+
+The two review notebooks run from aggregate results. The full training workflow uses the official competition files, which you can download through Kaggle. See the [run instructions](Reproduce.md) for the exact order and data dependencies.
+
+## Main finding
+
 Among applicants with no recorded repayment difficulty, our simulated policy rejected **36.26% of the male group and 23.01% of the female group**. Removing gender-related inputs narrowed the gap. The female group's false rejection rate rose to 27.45%, while the male group's rate stayed close to 36%.
 
 Start with the [five-minute slide outline and speaker notes](Presentation.md). Each chart below is a high-resolution PNG. Open the image and download the original to insert it into PowerPoint. The [methods and Q&A](Methods.md) explain the denominators, validation rules, robustness checks and sources.
